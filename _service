@@ -1,0 +1,33 @@
+<services>
+  <service name="download_files" mode="trylocal"/>
+  <service name="verify_file">
+    <param name="file">SuperTTC-Iosevka-34.2.1.zip</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">17a510eecefe44374ff41bc564440a80da81ab1182808ef28e1c6cc105593654</param>
+  </service>
+  <service name="verify_file">
+    <param name="file">SuperTTC-IosevkaSlab-34.2.1.zip</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">1add3b9a5d8cb15b51911b4ef2410697b78da74c022dc7392dd04fbd4660bd11</param>
+  </service>
+  <service name="verify_file">
+    <param name="file">SuperTTC-IosevkaSS08-34.2.1.zip</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">fc5f51bb85abcc8a2571832db5c217d6bf30dc1806e742b6cdb063914846923a</param>
+  </service>
+  <service name="verify_file">
+    <param name="file">LICENSE.md</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">4ba53c7c1cb39279aae5f8d7d22054c485c71169920e5a36ed098b115e2e3c5d</param>
+  </service>
+  <service name="verify_file">
+    <param name="file">README.md</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">f4f84ebdac18251458992111b06d12d6ad9991ab1f7f06ef752dfc2260c04463</param>
+  </service>
+  <service name="verify_file">
+    <param name="file">CHANGELOG.md</param>
+    <param name="verifier">sha256</param>
+    <param name="checksum">48a988d7c5d324b20b5863bbbb5264577abff2f72c403e295b865679c62aff99</param>
+  </service>
+</services>
